@@ -20,6 +20,8 @@ This project focuses on cleaning and preparing a messy customer sales dataset us
 - Removed duplicate records.
 - Performed final data quality checks.
 - Removed 15 original exact duplicate rows and 171 additional duplicate rows identified after standardization.
+- Total Duplicate Rows Removed: 186 (15 original exact duplicates + 171 additional duplicates after standardization).
+  
 ## Cleaning Results
 
 | Metric | Before Cleaning | After Cleaning |
