@@ -77,6 +77,16 @@ Four customer segments were identified:
 
 This project demonstrates how RFM analysis and K-Means Clustering can be used to understand customer purchasing behaviour, identify valuable customer groups, and support data-driven marketing decisions.
 
----
+## Dataset Download
+
+The original Online Retail II dataset is not included in this repository because of its large file size.
+
+Download the dataset from Kaggle:
+
+https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci
+
+After downloading, place the Excel file in the project folder and update the file path in the Jupyter Notebook if required.
+
+-----
 
 **Completed as part of the Oasis Infobyte Data Analytics Internship.**
