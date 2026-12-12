@@ -34,6 +34,14 @@ Some missing Customer IDs and Last Purchase Dates were retained because they cou
 - `OIBSIP_Task3_Data_Cleaning.ipynb` – Complete data cleaning workflow.
 - `messy_customer_sales_data.csv` – Original dataset.
 - `Cleaned_Customer_Sales_Data.csv` – Cleaned dataset.
+  
+## Duplicate Records – Final Note
+
+- Initially, 15 exact duplicate rows were identified and removed.
+- After data standardisation and missing-value imputation, 182 duplicate matches appeared.
+- These records were investigated and retained because they were not exact duplicates in the original dataset.
+- No additional rows were removed based only on the final duplicate count.
 
 ## Conclusion
 The project demonstrates practical data cleaning and preprocessing techniques to improve dataset consistency and quality.
+
