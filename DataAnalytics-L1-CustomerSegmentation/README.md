@@ -70,7 +70,6 @@ Four customer segments were identified:
 ## Files Included
 
 - Jupyter Notebook (`.ipynb`)
-- Screenshot Evidence (`.pdf`)
 - Analysis Screenshots (`.png`)
 
 ## Conclusion
